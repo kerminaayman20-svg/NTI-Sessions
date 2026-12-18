@@ -1,0 +1,62 @@
+/* 
+#a{
+    color: #5b24bb;
+    background-attachment:scroll;
+    font-size: 1rem;
+    font-weight: bold;
+    text-decoration-color: red;
+    text-align: center;
+    text-shadow: 0px 0px 5px red;
+    line-height: 1.2;
+    letter-spacing: 1px;
+    word-spacing: 10px;
+
+
+}
+section{
+    background-color: #bbb5c5;
+    overflow: hidden;
+    height: 3erm;
+    text-align: center;
+    letter-spacing: 1px;
+
+}
+div{
+    background-color: #5b24bb;
+    width: 50%;
+    min-height: 5rem;
+    text-align: center;
+    max-height: 7rem;
+    margin: 3%;
+    padding: 3%,5%,7%,1%;
+
+}
+*{
+    padding: 0;
+    margin: 0;
+} */
+*{
+    padding: 0;
+    margin: 0;
+}
+
+#images{
+    width: 30%;
+    height: 50%;
+}
+#divImage{
+    text-align: center;
+    margin: auto;
+    padding: auto;
+    /* background-color: yellow; */
+}
+.title{
+    text-align: center;
+    font-size: large;
+    text-decoration: underline;
+    margin: 3%;
+}
+#content{
+    text-align: center;
+    background-color: aqua;
+}
